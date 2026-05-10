@@ -1,0 +1,108 @@
+<div class="flex flex-col min-h-screen bg-slate-50">
+
+  <!-- ── Hero Section ── -->
+  <header class="relative bg-gradient-to-br from-green-900 via-green-800 to-green-600 text-white pt-20 pb-28 px-6 overflow-hidden">
+    <!-- Pattern Overlay -->
+    <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 20% 20%, white 0%, transparent 50%), radial-gradient(circle at 80% 80%, white 0%, transparent 40%)"></div>
+
+    <div class="relative max-w-3xl mx-auto text-center">
+      <div class="inline-flex items-center gap-3 bg-white/10 border border-white/20 rounded-full py-2 px-5 pr-6 mb-8 backdrop-blur-md">
+        <svg class="w-7 h-7 text-green-300" viewBox="0 0 40 40" fill="none">
+          <rect width="40" height="40" rx="12" fill="currentColor" fill-opacity="0.2"/>
+          <path d="M20 12a2 2 0 010 4c-3 0-6 3-6 8 0 2.2.6 4.2 1.6 5.8A8 8 0 0120 12z" fill="white"/>
+        </svg>
+        <span class="text-lg font-bold tracking-tight">AgriServe</span>
+      </div>
+
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-black leading-tight tracking-tight mb-5">
+        Agricultural Training<br>
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-green-200 to-green-400">Management Portal</span>
+      </h1>
+      
+      <p class="text-lg text-green-50 mb-10 leading-relaxed max-w-2xl mx-auto">
+        Empowering farmers and extension officers with structured training programs, interactive workshops, and seamless progress tracking.
+      </p>
+
+      <div class="inline-flex flex-wrap items-center justify-center gap-2 bg-white/10 border border-white/20 rounded-full py-2.5 px-6 backdrop-blur-md">
+        <div class="flex items-center gap-2 text-sm font-medium text-white/90">
+          <span class="text-base">🌾</span> Training Programs
+        </div>
+        <div class="w-px h-5 bg-white/25 mx-2"></div>
+        <div class="flex items-center gap-2 text-sm font-medium text-white/90">
+          <span class="text-base">🏡</span> Village Workshops
+        </div>
+        <div class="w-px h-5 bg-white/25 mx-2"></div>
+        <div class="flex items-center gap-2 text-sm font-medium text-white/90">
+          <span class="text-base">📋</span> Attendance Tracking
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Role Selector ── -->
+  <main class="flex-1 px-6 pb-16 -mt-10 relative z-10">
+    <div class="max-w-4xl mx-auto">
+      <p class="text-center text-sm font-bold uppercase tracking-widest text-slate-500 mb-6 drop-shadow-sm">Select your role to continue</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+        <!-- Program Manager -->
+        <button class="flex flex-col items-center md:items-start text-left bg-white border border-slate-200 rounded-3xl p-8 hover:border-green-400 hover:shadow-xl hover:-translate-y-1 transition-all group focus:outline-none focus:ring-4 focus:ring-green-500/20" (click)="navigate('manager')">
+          <div class="w-16 h-16 rounded-2xl bg-green-100 text-green-700 flex items-center justify-center mb-6 group-hover:bg-green-600 group-hover:text-white transition-colors">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 8h.01M11 8h6M7 12h.01M11 12h6"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Program Manager</h3>
+          <p class="text-sm text-slate-500 leading-relaxed mb-6 flex-1">Create training programs, schedule workshops, and oversee the full program lifecycle.</p>
+          <div class="w-10 h-10 rounded-full bg-slate-50 text-slate-400 flex items-center justify-center group-hover:bg-green-50 group-hover:text-green-600 transition-colors self-end md:self-start">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </button>
+
+        <!-- Extension Officer -->
+        <button class="flex flex-col items-center md:items-start text-left bg-white border border-slate-200 rounded-3xl p-8 hover:border-blue-400 hover:shadow-xl hover:-translate-y-1 transition-all group focus:outline-none focus:ring-4 focus:ring-blue-500/20" (click)="navigate('officer')">
+          <div class="w-16 h-16 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Extension Officer</h3>
+          <p class="text-sm text-slate-500 leading-relaxed mb-6 flex-1">Manage assigned workshops, conduct field sessions, and accurately record attendance.</p>
+          <div class="w-10 h-10 rounded-full bg-slate-50 text-slate-400 flex items-center justify-center group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors self-end md:self-start">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </button>
+
+        <!-- Farmer -->
+        <button class="flex flex-col items-center md:items-start text-left bg-white border border-slate-200 rounded-3xl p-8 hover:border-orange-400 hover:shadow-xl hover:-translate-y-1 transition-all group focus:outline-none focus:ring-4 focus:ring-orange-500/20" (click)="navigate('farmer')">
+          <div class="w-16 h-16 rounded-2xl bg-orange-50 text-orange-600 flex items-center justify-center mb-6 group-hover:bg-orange-500 group-hover:text-white transition-colors">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M12 2a10 10 0 00-7 17l7 3 7-3a10 10 0 00-7-17z"/><path d="M12 12V6M9 9l3-3 3 3"/><path d="M7 15c0 2.2 2.2 4 5 4s5-1.8 5-4"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Farmer</h3>
+          <p class="text-sm text-slate-500 leading-relaxed mb-6 flex-1">Browse upcoming agricultural workshops, register for sessions, and track learning progress.</p>
+          <div class="w-10 h-10 rounded-full bg-slate-50 text-slate-400 flex items-center justify-center group-hover:bg-orange-50 group-hover:text-orange-600 transition-colors self-end md:self-start">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </button>
+
+      </div>
+
+      <!-- Testing Notice -->
+      <!-- ⚠️ TESTING ONLY: Remove this notice block in production -->
+      <div class="flex items-start gap-3 mt-10 p-4 bg-amber-50 border border-amber-200 rounded-xl text-sm text-amber-800">
+        <svg class="w-5 h-5 shrink-0 mt-0.5 text-amber-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+        <span><strong>Testing Mode:</strong> Auth headers are currently hardcoded for development. No real login is required. Remove this notice and integrate proper authentication before production deployment.</span>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="py-6 text-center text-xs font-medium text-slate-400 border-t border-slate-200">
+    <p>AgriServe Training Management &middot; Powered by Cognizant AgriTech</p>
+  </footer>
+
+</div>
